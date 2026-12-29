@@ -63,6 +63,7 @@ class GeminiService:
                 if resp.status_code == 429:
                     wait = (2 ** attempt) + 1
                     logger.warning("Rate limited (429), retrying in %ds (attempt %d/%d)", wait, attempt + 1, max_retries)
+                    logger.error("OpenRouter 429 details: %s", resp.text[:1000])
                     last_error = "rate_limit"
                     time.sleep(wait)
                     continue
