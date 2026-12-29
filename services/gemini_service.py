@@ -1,7 +1,7 @@
 """
 LLM Service
 ===========
-Uses OpenRouter API with google/gemma-4-31b-it:free — supports Arabic & English.
+Uses OpenRouter API with nvidia/nemotron-3.5-lightning:free — supports Arabic & English.
 """
 
 from __future__ import annotations

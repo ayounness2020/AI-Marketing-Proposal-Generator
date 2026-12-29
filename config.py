@@ -18,7 +18,7 @@ FAISS_DIR.mkdir(parents=True, exist_ok=True)
 # ── Generation provider ───────────────────────────────────────────────────────
 # The current generation service calls OpenRouter (despite its legacy class name).
 OPENROUTER_API_KEY: str = os.getenv("OPENROUTER_API_KEY", "")
-OPENROUTER_MODEL: str = os.getenv("OPENROUTER_MODEL", "google/gemma-4-31b-it:free")
+OPENROUTER_MODEL: str = os.getenv("OPENROUTER_MODEL", "nvidia/nemotron-3.5-lightning:free")
 
 # ── Semantic embeddings ───────────────────────────────────────────────────────
 # Local Sentence Transformers model. Changing this model requires rebuilding FAISS.
